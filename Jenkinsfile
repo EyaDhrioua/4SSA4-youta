@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = 'TON_USER_DOCKERHUB/youtadhrioua_4ssa4_gestionprojets'
+        IMAGE_NAME = 'TON_USERNAME_DOCKERHUB/nomprenom_4ssa4_gestionprojets'
     }
 
     stages {
